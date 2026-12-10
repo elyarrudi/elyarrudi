@@ -1,6 +1,6 @@
 # Elyar Rudi
 
-Junior Machine learning , deep learning,
+ Machine learning , deep learning,
  computer vision and LLM engineer. 
 
 ## Featured projects
