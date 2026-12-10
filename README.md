@@ -1,7 +1,6 @@
 # Elyar Rudi
 
- Machine learning , deep learning,
- computer vision and LLM engineer. 
+Machine Learning | Deep Learning | Computer Vision & LLM Engineer
 
 ## Featured projects
 
